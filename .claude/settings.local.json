@@ -26,7 +26,13 @@
       "Bash(npx tsc:*)",
       "Bash(npx lightswind:*)",
       "Bash(npx lightswind@latest list)",
-      "Bash(npx shadcn@latest add @react-bits/OptionWheel-JS-CSS)"
+      "Bash(npx shadcn@latest add @react-bits/OptionWheel-JS-CSS)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git push:*)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)",
+      "Bash(gh api:*)"
     ]
   }
 }
