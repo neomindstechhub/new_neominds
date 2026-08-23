@@ -59,7 +59,7 @@ export const getOrganizationSchema = () => ({
   "founder": [
     {
       "@type": "Person",
-      "name": "Shaik Ali Asgar",
+      "name": "Ali Asgar",
       "jobTitle": "Founder & Lead AI Engineer",
       "sameAs": "https://www.linkedin.com/in/shaik-asgar/"
     },

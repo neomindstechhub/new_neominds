@@ -27,7 +27,7 @@ const MENTORS: MentorBadge[] = [
   {
     id: 2,
     badgeId: "G-NM-84902",
-    name: "Shaik Ali Asgar",
+    name: "Ali Asgar",
     role: "Founder & Lead AI Engineer",
     companyBadge: "NEOMINDS TECH HUB",
     image: "/images/ali asgar.png",

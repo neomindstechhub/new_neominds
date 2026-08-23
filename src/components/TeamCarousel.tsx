@@ -2,7 +2,7 @@ import React, { useState, useRef, useCallback } from "react";
 
 const teamMembers = [
   {
-    name: "Shaik Ali Asgar",
+    name: "Ali Asgar",
     role: "Founder & Lead AI Engineer",
     description:
       "Visionary leader building the future of AI education. Passionate about transforming careers through real-world AI training and production engineering standards.",

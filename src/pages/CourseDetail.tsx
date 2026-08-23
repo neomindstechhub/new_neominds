@@ -211,7 +211,7 @@ const coursesData: Course[] = [
       duration: "8 Weeks (2 Months)",
       timings: "Intensive 4-day/week schedule | Evening & Weekend batches available",
     },
-    instructors: ["Shaik Asgar", "Mohd Abdul Khadar", "Industry AI Lead Mentors"],
+    instructors: ["Ali Asgar", "Mohd Abdul Khadar", "Industry AI Lead Mentors"],
     color: "255,107,53",
   },
   {
@@ -592,7 +592,7 @@ const coursesData: Course[] = [
       duration: "20 Weeks (5 Months)",
       timings: "Weekdays: 7-9 PM IST | Weekends: 10 AM - 1 PM IST",
     },
-    instructors: ["IIT Alum Mentors", "Shaik Asgar", "Mohd Abdul Khadar"],
+    instructors: ["IIT Alum Mentors", "Ali Asgar", "Mohd Abdul Khadar"],
     color: "255,107,53",
   },
   {
@@ -708,7 +708,7 @@ const coursesData: Course[] = [
       duration: "24 Weeks (6 Months)",
       timings: "Weekdays: 7-9 PM IST | Weekends: 10 AM - 1 PM IST",
     },
-    instructors: ["Shaik Asgar", "Mohd Abdul Khadar", "Industry Mentors"],
+    instructors: ["Ali Asgar", "Mohd Abdul Khadar", "Industry Mentors"],
     color: "255,107,53",
   },
 ];

@@ -20,7 +20,7 @@ export const blogPosts = [
     id: 1,
     title: "OpenAI's Stargate Project: The $500 Billion AI Infrastructure Revolution",
     category: "Technology Trends",
-    author: "Dr. Shaik Asgar",
+    author: "Ali Asgar",
     date: "Jan 25, 2025",
     readTime: "8 min read",
     description:
@@ -56,7 +56,7 @@ export const blogPosts = [
     id: 4,
     title: "AI in Journalism: 9% of News Articles Are Now AI-Generated",
     category: "Industry Insights",
-    author: "Dr. Shaik Asgar",
+    author: "Ali Asgar",
     date: "Jan 18, 2025",
     readTime: "7 min read",
     description:
@@ -104,7 +104,7 @@ export const blogPosts = [
     id: 8,
     title: "E-commerce AI Revolution: How Machine Learning Transforms Online Retail",
     category: "Industry Insights",
-    author: "Dr. Shaik Asgar",
+    author: "Ali Asgar",
     date: "Jan 8, 2025",
     readTime: "6 min read",
     description:
@@ -140,7 +140,7 @@ export const blogPosts = [
     id: 11,
     title: "Healthcare AI: Real-World Applications Saving Lives in 2025",
     category: "Industry Insights",
-    author: "Dr. Shaik Asgar",
+    author: "Ali Asgar",
     date: "Dec 30, 2024",
     readTime: "7 min read",
     description:
@@ -188,7 +188,7 @@ export const blogPosts = [
     id: 15,
     title: "FinTech AI: How Banks Use Machine Learning for Risk Management",
     category: "Industry Insights",
-    author: "Dr. Shaik Asgar",
+    author: "Ali Asgar",
     date: "Dec 20, 2024",
     readTime: "6 min read",
     description:
