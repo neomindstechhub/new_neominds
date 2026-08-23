@@ -1,0 +1,30 @@
+# neominds TechHub - Humans.txt
+# https://neomindstechhub.com
+
+# TEAM
+
+    neominds TechHub -- Community & Operations
+    Contact: neominds90@gmail.com
+    Location: Hyderabad, Telangana, India
+    Website: https://neomindstechhub.com
+
+# THANKS
+
+    Our amazing community of 5000+ members
+    All the students who learn, teach, and grow with us
+    Industry partners and hiring companies
+
+# SITE
+
+    Last update: 2024/12/19
+    Standards: HTML5, CSS3, JavaScript (ES6+)
+    Components: React, TypeScript, Tailwind CSS
+    Software: Vite, React Router, Framer Motion, GSAP
+
+# BRAND
+
+    Name: neominds TechHub
+    Domain: neomindstechhub.com
+    Tagline: Learn. Teach. Grow Together.
+    Mission: Build a techhub community where learning, teaching, and growing happens together
+

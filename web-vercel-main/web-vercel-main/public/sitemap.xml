@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://neomindstechhub.com/</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>neominds TechHub - AI Bootcamp India</image:title>
+      <image:caption>Hands-on AI Training with Real Client Projects</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- Courses Listing -->
+  <url>
+    <loc>https://neomindstechhub.com/courses</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>AI Courses - neominds TechHub</image:title>
+      <image:caption>AI training programs with real client projects</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- Core Course Pages -->
+  <url>
+    <loc>https://neomindstechhub.com/courses/ai-power-user</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/card1.jpg</image:loc>
+      <image:title>AI Power User Course - 6 Weeks</image:title>
+      <image:caption>Learn AI tools and automation - no coding required</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/courses/ai-engineer</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/card2.jpg</image:loc>
+      <image:title>AI Engineer Course - 24 Weeks</image:title>
+      <image:caption>Production-ready AI engineer with domain specializations</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/courses/agentic-ai-automation</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/card3.jpg</image:loc>
+      <image:title>Agentic AI &amp; Automation Course - 8 Weeks</image:title>
+      <image:caption>Build autonomous AI agents</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/courses/full-stack-vibe-coding</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/card4.jpg</image:loc>
+      <image:title>Full Stack Development Course - 12 Weeks</image:title>
+      <image:caption>React, Next.js, Node.js with AI-assisted coding</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/courses/applied-data-science-genai</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/card5.jpg</image:loc>
+      <image:title>AI Data Science Course - 20 Weeks</image:title>
+      <image:caption>ML, Deep Learning, NLP with domain specializations</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/courses/advanced-data-analytics-genai</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>AI Data Analytics Course - 12 Weeks</image:title>
+      <image:caption>Excel, SQL, Power BI, Python analytics</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/courses/digital-marketing-analyst</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>AI Digital Marketing Analyst Course - 3 Months</image:title>
+      <image:caption>SEO, Ads, Social Media with AI tools</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- Company Pages -->
+  <url>
+    <loc>https://neomindstechhub.com/about</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>About neominds TechHub</image:title>
+      <image:caption>India's first AI-focused bootcamp</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/contact</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>Contact neominds TechHub</image:title>
+      <image:caption>Book a free demo for AI training</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/placements</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>AI Career Placements - 73% Success Rate</image:title>
+      <image:caption>Students placed at Google, Microsoft, Amazon</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/services</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>AI Services - neominds TechHub</image:title>
+      <image:caption>AI solutions and web development services</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/custom-training</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>Corporate AI Training Programs</image:title>
+      <image:caption>Custom AI training for corporates and colleges</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/certifications</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>AI Certifications - AWS, Google, Microsoft</image:title>
+      <image:caption>Industry certifications included with training</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/partners</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>Our Partners - Hiring and Technology</image:title>
+      <image:caption>Google, Microsoft, Amazon hiring partners</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/blog</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>AI Blog - Industry Insights</image:title>
+      <image:caption>AI trends, career tips, success stories</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://neomindstechhub.com/faq</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://neomindstechhub.com/images/neominds-logo.png</image:loc>
+      <image:title>FAQ - AI Training Questions</image:title>
+      <image:caption>Frequently asked questions about courses</image:caption>
+    </image:image>
+  </url>
+  
+</urlset>

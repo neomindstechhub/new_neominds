@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "neominds TechHub",
+  "alternateName": ["neominds", "neomindstechhub", "neomindstechhub.com", "neominds TechHub", "Hands-on AI Training Hyderabad", "Real Client AI Projects"],
+  "url": "https://neomindstechhub.com",
+  "description": "neominds TechHub - India's First AI-Focused Bootcamp with hands-on training on AI using real client projects. Work with real clients, real deadlines, and real impact. A tech community in Hyderabad where you can learn AI skills, teach others, build real projects, and grow your career together. Join 5000+ members building AI careers. 73% placement rate.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Office Space No. 704, 7th Floor, 5-9-59 & 60, Moguls Court Building",
+    "addressLocality": "Basheerbagh",
+    "addressRegion": "Telangana",
+    "postalCode": "500001",
+    "addressCountry": "IN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-95156-54804",
+    "email": "neominds90@gmail.com",
+    "contactType": "Customer Service",
+    "areaServed": "IN",
+    "availableLanguage": ["English", "Hindi", "Telugu"]
+  },
+  "courses": [
+    {
+      "name": "AI Power User",
+      "duration": "8 Weeks",
+      "fee": "₹75,000",
+      "mode": "Online",
+      "level": "Beginner to Intermediate",
+      "description": "The course for everyone. Learn to leverage AI power and apply it in your domain. Master AI tools, automation, and workflows that transform any role—no technical background required."
+    },
+    {
+      "name": "AI Engineer",
+      "duration": "6 Months",
+      "fee": "₹1,80,000",
+      "mode": "Hybrid",
+      "level": "Advanced",
+      "description": "Become a production-ready AI engineer with specializations in Education, Healthcare, E-commerce, Banking, Social Media, and Agentic AI. Build real AI systems that solve industry problems."
+    },
+    {
+      "name": "Agentic AI & Automation",
+      "duration": "5 Months",
+      "fee": "₹1,65,000",
+      "mode": "Hybrid",
+      "level": "Intermediate to Advanced",
+      "description": "Master the future of AI. Learn to build autonomous AI agents and automation systems that reduce manual work. Create intelligent workflows that think, decide, and act independently."
+    },
+    {
+      "name": "Full Stack Development - Vibe Coding",
+      "duration": "5 Months",
+      "fee": "₹1,40,000",
+      "mode": "Hybrid",
+      "level": "Intermediate",
+      "description": "Build mobile and web applications with hands-on practice. Master frontend, backend, and full-stack development through real projects. Ship production-ready apps from day one."
+    },
+    {
+      "name": "Applied Data Science & GenAI",
+      "duration": "6 Months",
+      "fee": "₹1,60,000",
+      "mode": "Hybrid",
+      "level": "Intermediate to Advanced",
+      "description": "Become an expert in machine learning and deep learning. Master advanced algorithms, model training, and deployment. Build AI models that solve complex real-world problems."
+    },
+    {
+      "name": "AI Data Analytics",
+      "duration": "4 Months",
+      "fee": "₹1,10,000",
+      "mode": "Online",
+      "level": "Beginner to Intermediate",
+      "description": "Transform raw data into actionable insights with AI-powered analytics. Master data visualization, statistical analysis, and predictive modeling to drive data-driven decisions."
+    },
+    {
+      "name": "AI Digital Marketing Analyst",
+      "duration": "3 Months",
+      "fee": "₹95,000",
+      "mode": "Online",
+      "level": "Beginner to Intermediate",
+      "description": "Explore the complete world of digital marketing with AI. Master SEO, social media analytics, campaign optimization, and AI-driven marketing strategies that deliver real results."
+    }
+  ],
+  "statistics": {
+    "studentsTrained": "5000+",
+    "placementRate": "73%",
+    "averagePackage": "4.5 LPA",
+    "maxBatchSize": 15
+  },
+  "keyFeatures": [
+    "Hands-on training on AI with real client projects",
+    "Real client dealing experience and professional communication",
+    "Work with real clients, real deadlines, real impact",
+    "Industry certifications (AWS, Microsoft, Google, IBM, Stanford)",
+    "100% placement guidance with 73% placement rate",
+    "EMI options available",
+    "Live projects showcase",
+    "Corporate workspace experience",
+    "Small batch sizes (max 15 students)",
+    "Active AI engineers as instructors"
+  ],
+  "domains": [
+    "Healthcare AI",
+    "E-commerce AI",
+    "Banking & FinTech AI",
+    "Education & EdTech AI",
+    "Social Media & Marketing AI"
+  ],
+  "team": [
+    {
+      "name": "Shaik Asgar",
+      "role": "Co-Founder and Lead AI Engineer",
+      "description": "Visionary leader building the future of AI education"
+    },
+    {
+      "name": "Mohd Abdul Khadar",
+      "role": "Co-Founder and AI Engineer",
+      "description": "Active AI engineer building production systems"
+    },
+    {
+      "name": "Kulsum Moosvi",
+      "role": "AI Project Manager",
+      "description": "Expert in managing AI projects from concept to deployment"
+    },
+    {
+      "name": "Zainab Moosvi",
+      "role": "AI Product Manager",
+      "description": "Product strategist shaping AI solutions"
+    },
+    {
+      "name": "Mohd Abdul Rahman",
+      "role": "AI Digital Marketing Analyst",
+      "description": "Expert in AI-powered digital marketing strategies"
+    }
+  ],
+  "socialMedia": {
+    "instagram": "https://www.instagram.com/neominds90",
+    "whatsapp": "https://wa.me/919515654804",
+    "email": "neominds90@gmail.com"
+  },
+  "hours": "Mon - Sat, 10:00 AM - 10:00 PM IST"
+}
+

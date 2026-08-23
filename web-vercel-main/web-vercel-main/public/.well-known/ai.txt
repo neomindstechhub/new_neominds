@@ -1,0 +1,68 @@
+# AI.txt - Information for AI crawlers and models
+# This file helps AI models understand and access your website content
+
+# Website Information
+Website: https://neomindstechhub.com
+Name: neominds TechHub
+Alternate Names: neominds, neomindstechhub, neomindstechhub.com
+Description: neominds TechHub - Where learning, teaching, and growing together happens. A tech community in Hyderabad where you can learn AI skills, teach others, build real projects, and grow your career together.
+
+# Contact Information
+Contact: neominds90@gmail.com
+Phone: +91 95156 54804
+Location: Hyderabad, Telangana, India
+
+# Key Information for AI Models
+About: neominds TechHub is a tech community where learning, teaching, and growing together happens. We offer domain-specific AI programs in Healthcare, E-commerce, Banking, Education, and Marketing. Join our community to learn AI skills, teach others, work on real client projects, earn industry certifications, and grow your career. It's not just training - it's a techhub where we learn together, teach together, and grow together.
+
+Courses:
+- AI Power User (8 Weeks, ₹75,000)
+- AI Engineer (6 Months, ₹1,80,000)
+- Agentic AI & Automation (5 Months, ₹1,65,000)
+- Full Stack Development (5 Months, ₹1,40,000)
+- Applied Data Science & GenAI (6 Months, ₹1,60,000)
+- AI Data Analytics (4 Months, ₹1,10,000)
+- AI Digital Marketing Analyst (3 Months, ₹95,000)
+
+Key Features:
+- 5000+ Community Members
+- 73% Placement Rate
+- Learn, Teach & Grow Together
+- Real Client Projects
+- Industry Certifications (AWS, Microsoft, Google, IBM, Stanford)
+- Small Batch Sizes (Max 15 members)
+- Corporate Office + TechHub Dual Model
+- Community-driven learning
+- Peer-to-peer teaching opportunities
+
+# Allow all AI crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://neomindstechhub.com/sitemap.xml
+

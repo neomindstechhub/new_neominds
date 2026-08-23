@@ -1,0 +1,79 @@
+{
+  "name": "neominds TechHub - Learn. Teach. Grow Together.",
+  "short_name": "neominds TechHub",
+  "description": "neominds TechHub - Where learning, teaching, and growing together happens. Join our tech community in Hyderabad. Learn AI skills, teach others, build real projects, and grow your career together.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#FF6B35",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "technology", "business"],
+  "icons": [
+    {
+      "src": "/images/neominds-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop-1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "neominds TechHub Homepage"
+    },
+    {
+      "src": "/screenshots/mobile-1.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "neominds TechHub Mobile View"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Courses",
+      "short_name": "Courses",
+      "description": "Browse AI courses and training programs",
+      "url": "/courses",
+      "icons": [
+        {
+          "src": "/images/neominds-logo.png",
+          "sizes": "any"
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "description": "Get in touch with neominds TechHub",
+      "url": "/contact",
+      "icons": [
+        {
+          "src": "/images/neominds-logo.png",
+          "sizes": "any"
+        }
+      ]
+    },
+    {
+      "name": "About",
+      "short_name": "About",
+      "description": "Learn about neominds TechHub",
+      "url": "/about",
+      "icons": [
+        {
+          "src": "/images/neominds-logo.png",
+          "sizes": "any"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
+

@@ -1,0 +1,8 @@
+# neominds TechHub - ads.txt
+# https://neomindstechhub.com/ads.txt
+
+# This file is for authorized digital sellers
+# Currently no ad networks authorized
+
+# For advertising inquiries, contact: neominds90@gmail.com
+

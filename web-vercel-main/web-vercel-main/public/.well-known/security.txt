@@ -1,0 +1,8 @@
+Contact: mailto:neominds90@gmail.com
+Expires: 2025-12-31T23:59:59.000Z
+Preferred-Languages: en, hi, te
+Canonical: https://neomindstechhub.com/.well-known/security.txt
+
+# neominds TechHub Security Policy
+# Report security vulnerabilities responsibly
+

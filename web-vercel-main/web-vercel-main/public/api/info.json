@@ -1,0 +1,97 @@
+{
+  "name": "neominds TechHub",
+  "alternateNames": ["neominds", "neomindstechhub", "neomindstechhub.com"],
+  "type": "EducationalOrganization",
+  "description": "neominds TechHub - Where learning, teaching, and growing together happens. A tech community in Hyderabad where you can learn AI skills, teach others, build real projects, and grow your career together.",
+  "website": "https://neomindstechhub.com",
+  "location": {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "India",
+    "address": "Office Space No. 704, 7th Floor, 5-9-59 & 60, Moguls Court Building, Basheerbagh, Hyderabad-500001"
+  },
+  "contact": {
+    "phone": "+91 95156 54804",
+    "email": "neominds90@gmail.com",
+    "whatsapp": "https://wa.me/919515654804",
+    "instagram": "https://www.instagram.com/neominds90"
+  },
+  "courses": [
+    {
+      "id": "ai-power-user",
+      "name": "AI Power User",
+      "duration": "8 Weeks",
+      "fee": "₹75,000",
+      "mode": "Online",
+      "level": "Beginner to Intermediate"
+    },
+    {
+      "id": "ai-engineer",
+      "name": "AI Engineer",
+      "duration": "6 Months",
+      "fee": "₹1,80,000",
+      "mode": "Hybrid",
+      "level": "Advanced"
+    },
+    {
+      "id": "agentic-ai-automation",
+      "name": "Agentic AI & Automation",
+      "duration": "5 Months",
+      "fee": "₹1,65,000",
+      "mode": "Hybrid",
+      "level": "Intermediate to Advanced"
+    },
+    {
+      "id": "full-stack-vibe-coding",
+      "name": "Full Stack Development - Vibe Coding",
+      "duration": "5 Months",
+      "fee": "₹1,40,000",
+      "mode": "Hybrid",
+      "level": "Intermediate"
+    },
+    {
+      "id": "applied-data-science-genai",
+      "name": "Applied Data Science & GenAI",
+      "duration": "6 Months",
+      "fee": "₹1,60,000",
+      "mode": "Hybrid",
+      "level": "Intermediate to Advanced"
+    },
+    {
+      "id": "ai-data-analytics",
+      "name": "AI Data Analytics",
+      "duration": "4 Months",
+      "fee": "₹1,10,000",
+      "mode": "Online",
+      "level": "Beginner to Intermediate"
+    },
+    {
+      "id": "ai-digital-marketing-analyst",
+      "name": "AI Digital Marketing Analyst",
+      "duration": "3 Months",
+      "fee": "₹95,000",
+      "mode": "Online",
+      "level": "Beginner to Intermediate"
+    }
+  ],
+  "statistics": {
+    "communityMembers": "5000+",
+    "placementRate": "73%",
+    "averagePackage": "4.5 LPA",
+    "maxBatchSize": 15
+  },
+  "keyFeatures": [
+    "Learn, Teach & Grow Together",
+    "Community-driven learning",
+    "Peer-to-peer teaching opportunities",
+    "Real client projects with real deadlines",
+    "Industry certifications (AWS, Microsoft, Google, IBM, Stanford)",
+    "100% placement guidance",
+    "EMI options available",
+    "Small batch sizes (max 15 members)",
+    "Active AI engineers as instructors",
+    "TechHub community support"
+  ],
+  "tagline": "Learn. Teach. Grow Together."
+}
+
